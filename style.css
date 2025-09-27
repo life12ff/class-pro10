@@ -1,0 +1,48 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(17, 206, 143);
+    color: black;
+}
+h1{
+    color: rgb(122, 121, 14)
+
+}
+a{
+    color: rgb(122, 255, 13);
+    text-decoration: none;
+}
+a:hover{
+    color: rgb(7, 7, 110), 35, 230);
+    background-color: greenyellow;
+}
+ul>li{
+    font-weight: bold;
+}
+h1+p{
+    background-color: rgb(9, 71, 71);
+    padding: 10px;
+    border-radius: 10px;
+}
+ul li :hover{
+    color: rgba(255, 0, 0, 0.363);
+    background-color: rgb(153, 0, 255);
+}
+ul li :nth-child(2){
+    color: rgb(236, 74, 174));
+    background-color: rgb(0, 156, 247);
+    font-size: 20px;
+}
+p:not(:first-of-type) {
+    text-decoration: underline;
+
+}
+ul li::before{
+    content: " 👨🏻‍🚀";
+}
+a ::after{
+    content: " link";
+}
+p::first-letter{
+    font-size: 200%;
+    color: red;
+}
